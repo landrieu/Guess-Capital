@@ -1,0 +1,5950 @@
+[
+ {
+  "name": "Afghanistan",
+  "capital": "Kabul",
+  "currencies": [
+   {
+    "code": "AFN",
+    "name": "Afghan afghani",
+    "symbol": "؋"
+   }
+  ],
+  "population": 43844111,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   33,
+   65
+  ],
+  "flag": "/guess/api/flags/afg.svg",
+  "alpha2Code": "AF",
+  "alpha3Code": "AFG",
+  "callingCodes": [
+   "93"
+  ]
+ },
+ {
+  "name": "Albania",
+  "capital": "Tirana",
+  "currencies": [
+   {
+    "code": "ALL",
+    "name": "Albanian lek",
+    "symbol": "L"
+   }
+  ],
+  "population": 2349622,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   41,
+   20
+  ],
+  "flag": "/guess/api/flags/alb.svg",
+  "alpha2Code": "AL",
+  "alpha3Code": "ALB",
+  "callingCodes": [
+   "355"
+  ]
+ },
+ {
+  "name": "Algeria",
+  "capital": "Algiers",
+  "currencies": [
+   {
+    "code": "DZD",
+    "name": "Algerian dinar",
+    "symbol": "د.ج"
+   }
+  ],
+  "population": 47435312,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   28,
+   3
+  ],
+  "flag": "/guess/api/flags/dza.svg",
+  "alpha2Code": "DZ",
+  "alpha3Code": "DZA",
+  "callingCodes": [
+   "213"
+  ]
+ },
+ {
+  "name": "American Samoa",
+  "capital": "Pago Pago",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 46029,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -14.33333333,
+   -170
+  ],
+  "flag": "/guess/api/flags/asm.svg",
+  "alpha2Code": "AS",
+  "alpha3Code": "ASM",
+  "callingCodes": [
+   "1684"
+  ]
+ },
+ {
+  "name": "Andorra",
+  "capital": "Andorra la Vella",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 82904,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   42.5,
+   1.5
+  ],
+  "flag": "/guess/api/flags/and.svg",
+  "alpha2Code": "AD",
+  "alpha3Code": "AND",
+  "callingCodes": [
+   "376"
+  ]
+ },
+ {
+  "name": "Angola",
+  "capital": "Luanda",
+  "currencies": [
+   {
+    "code": "AOA",
+    "name": "Angolan kwanza",
+    "symbol": "Kz"
+   }
+  ],
+  "population": 39040039,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -12.5,
+   18.5
+  ],
+  "flag": "/guess/api/flags/ago.svg",
+  "alpha2Code": "AO",
+  "alpha3Code": "AGO",
+  "callingCodes": [
+   "244"
+  ]
+ },
+ {
+  "name": "Anguilla",
+  "capital": "The Valley",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.25,
+   -63.16666666
+  ],
+  "flag": "/guess/api/flags/aia.svg",
+  "alpha2Code": "AI",
+  "alpha3Code": "AIA",
+  "callingCodes": [
+   "1264"
+  ]
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "capital": "Saint John's",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 94209,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   17.05,
+   -61.8
+  ],
+  "flag": "/guess/api/flags/atg.svg",
+  "alpha2Code": "AG",
+  "alpha3Code": "ATG",
+  "callingCodes": [
+   "1268"
+  ]
+ },
+ {
+  "name": "Argentina",
+  "capital": "Buenos Aires",
+  "currencies": [
+   {
+    "code": "ARS",
+    "name": "Argentine peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 45851378,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -34,
+   -64
+  ],
+  "flag": "/guess/api/flags/arg.svg",
+  "alpha2Code": "AR",
+  "alpha3Code": "ARG",
+  "callingCodes": [
+   "54"
+  ]
+ },
+ {
+  "name": "Armenia",
+  "capital": "Yerevan",
+  "currencies": [
+   {
+    "code": "AMD",
+    "name": "Armenian dram",
+    "symbol": "֏"
+   }
+  ],
+  "population": 3086600,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   40,
+   45
+  ],
+  "flag": "/guess/api/flags/arm.svg",
+  "alpha2Code": "AM",
+  "alpha3Code": "ARM",
+  "callingCodes": [
+   "374"
+  ]
+ },
+ {
+  "name": "Aruba",
+  "capital": "Oranjestad",
+  "currencies": [
+   {
+    "code": "AWG",
+    "name": "Aruban florin",
+    "symbol": "ƒ"
+   }
+  ],
+  "population": 109545,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   12.5,
+   -69.96666666
+  ],
+  "flag": "/guess/api/flags/abw.svg",
+  "alpha2Code": "AW",
+  "alpha3Code": "ABW",
+  "callingCodes": [
+   "297"
+  ]
+ },
+ {
+  "name": "Australia",
+  "capital": "Canberra",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 27611026,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -27,
+   133
+  ],
+  "flag": "/guess/api/flags/aus.svg",
+  "alpha2Code": "AU",
+  "alpha3Code": "AUS",
+  "callingCodes": [
+   "61"
+  ]
+ },
+ {
+  "name": "Austria",
+  "capital": "Vienna",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 9206585,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   47.33333333,
+   13.33333333
+  ],
+  "flag": "/guess/api/flags/aut.svg",
+  "alpha2Code": "AT",
+  "alpha3Code": "AUT",
+  "callingCodes": [
+   "43"
+  ]
+ },
+ {
+  "name": "Azerbaijan",
+  "capital": "Baku",
+  "currencies": [
+   {
+    "code": "AZN",
+    "name": "Azerbaijani manat",
+    "symbol": "₼"
+   }
+  ],
+  "population": 10243620,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   40.5,
+   47.5
+  ],
+  "flag": "/guess/api/flags/aze.svg",
+  "alpha2Code": "AZ",
+  "alpha3Code": "AZE",
+  "callingCodes": [
+   "994"
+  ]
+ },
+ {
+  "name": "Bahamas",
+  "capital": "Nassau",
+  "currencies": [
+   {
+    "code": "BSD",
+    "name": "Bahamian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 403033,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   24.25,
+   -76
+  ],
+  "flag": "/guess/api/flags/bhs.svg",
+  "alpha2Code": "BS",
+  "alpha3Code": "BHS",
+  "callingCodes": [
+   "1242"
+  ]
+ },
+ {
+  "name": "Bahrain",
+  "capital": "Manama",
+  "currencies": [
+   {
+    "code": "BHD",
+    "name": "Bahraini dinar",
+    "symbol": "د.ب"
+   }
+  ],
+  "population": 1603260,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   26,
+   50.55
+  ],
+  "flag": "/guess/api/flags/bhr.svg",
+  "alpha2Code": "BH",
+  "alpha3Code": "BHR",
+  "callingCodes": [
+   "973"
+  ]
+ },
+ {
+  "name": "Bangladesh",
+  "capital": "Dhaka",
+  "currencies": [
+   {
+    "code": "BDT",
+    "name": "Bangladeshi taka",
+    "symbol": "৳"
+   }
+  ],
+  "population": 175686899,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   24,
+   90
+  ],
+  "flag": "/guess/api/flags/bgd.svg",
+  "alpha2Code": "BD",
+  "alpha3Code": "BGD",
+  "callingCodes": [
+   "880"
+  ]
+ },
+ {
+  "name": "Barbados",
+  "capital": "Bridgetown",
+  "currencies": [
+   {
+    "code": "BBD",
+    "name": "Barbadian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 282623,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.16666666,
+   -59.53333333
+  ],
+  "flag": "/guess/api/flags/brb.svg",
+  "alpha2Code": "BB",
+  "alpha3Code": "BRB",
+  "callingCodes": [
+   "1246"
+  ]
+ },
+ {
+  "name": "Belarus",
+  "capital": "Minsk",
+  "currencies": [
+   {
+    "code": "BYN",
+    "name": "Belarusian ruble",
+    "symbol": "Br"
+   }
+  ],
+  "population": 9082690,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   53,
+   28
+  ],
+  "flag": "/guess/api/flags/blr.svg",
+  "alpha2Code": "BY",
+  "alpha3Code": "BLR",
+  "callingCodes": [
+   "375"
+  ]
+ },
+ {
+  "name": "Belgium",
+  "capital": "Brussels",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 11919402,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   50.83333333,
+   4
+  ],
+  "flag": "/guess/api/flags/bel.svg",
+  "alpha2Code": "BE",
+  "alpha3Code": "BEL",
+  "callingCodes": [
+   "32"
+  ]
+ },
+ {
+  "name": "Belize",
+  "capital": "Belmopan",
+  "currencies": [
+   {
+    "code": "BZD",
+    "name": "Belize dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 422924,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   17.25,
+   -88.75
+  ],
+  "flag": "/guess/api/flags/blz.svg",
+  "alpha2Code": "BZ",
+  "alpha3Code": "BLZ",
+  "callingCodes": [
+   "501"
+  ]
+ },
+ {
+  "name": "Benin",
+  "capital": "Porto-Novo",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 14814460,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   9.5,
+   2.25
+  ],
+  "flag": "/guess/api/flags/ben.svg",
+  "alpha2Code": "BJ",
+  "alpha3Code": "BEN",
+  "callingCodes": [
+   "229"
+  ]
+ },
+ {
+  "name": "Bermuda",
+  "capital": "Hamilton",
+  "currencies": [
+   {
+    "code": "BMD",
+    "name": "Bermudian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 64555,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   32.33333333,
+   -64.75
+  ],
+  "flag": "/guess/api/flags/bmu.svg",
+  "alpha2Code": "BM",
+  "alpha3Code": "BMU",
+  "callingCodes": [
+   "1441"
+  ]
+ },
+ {
+  "name": "Bhutan",
+  "capital": "Thimphu",
+  "currencies": [
+   {
+    "code": "BTN",
+    "name": "Bhutanese ngultrum",
+    "symbol": "Nu."
+   },
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   }
+  ],
+  "population": 796682,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   27.5,
+   90.5
+  ],
+  "flag": "/guess/api/flags/btn.svg",
+  "alpha2Code": "BT",
+  "alpha3Code": "BTN",
+  "callingCodes": [
+   "975"
+  ]
+ },
+ {
+  "name": "Bolivia",
+  "capital": "Sucre",
+  "currencies": [
+   {
+    "code": "BOB",
+    "name": "Bolivian boliviano",
+    "symbol": "Bs."
+   }
+  ],
+  "population": 12581843,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -17,
+   -65
+  ],
+  "flag": "/guess/api/flags/bol.svg",
+  "alpha2Code": "BO",
+  "alpha3Code": "BOL",
+  "callingCodes": [
+   "591"
+  ]
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "capital": "Sarajevo",
+  "currencies": [
+   {
+    "code": "BAM",
+    "name": "Bosnia and Herzegovina convertible mark",
+    "symbol": "KM"
+   }
+  ],
+  "population": 3140095,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   44,
+   18
+  ],
+  "flag": "/guess/api/flags/bih.svg",
+  "alpha2Code": "BA",
+  "alpha3Code": "BIH",
+  "callingCodes": [
+   "387"
+  ]
+ },
+ {
+  "name": "Botswana",
+  "capital": "Gaborone",
+  "currencies": [
+   {
+    "code": "BWP",
+    "name": "Botswana pula",
+    "symbol": "P"
+   }
+  ],
+  "population": 2562122,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -22,
+   24
+  ],
+  "flag": "/guess/api/flags/bwa.svg",
+  "alpha2Code": "BW",
+  "alpha3Code": "BWA",
+  "callingCodes": [
+   "267"
+  ]
+ },
+ {
+  "name": "Brazil",
+  "capital": "Brasília",
+  "currencies": [
+   {
+    "code": "BRL",
+    "name": "Brazilian real",
+    "symbol": "R$"
+   }
+  ],
+  "population": 212812405,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -10,
+   -55
+  ],
+  "flag": "/guess/api/flags/bra.svg",
+  "alpha2Code": "BR",
+  "alpha3Code": "BRA",
+  "callingCodes": [
+   "55"
+  ]
+ },
+ {
+  "name": "British Indian Ocean Territory",
+  "capital": "Diego Garcia",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -6,
+   71.5
+  ],
+  "flag": "/guess/api/flags/iot.svg",
+  "alpha2Code": "IO",
+  "alpha3Code": "IOT",
+  "callingCodes": [
+   "246"
+  ]
+ },
+ {
+  "name": "British Virgin Islands",
+  "capital": "Road Town",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 39732,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.431383,
+   -64.62305
+  ],
+  "flag": "/guess/api/flags/vgb.svg",
+  "alpha2Code": "VG",
+  "alpha3Code": "VGB",
+  "callingCodes": [
+   "1284"
+  ]
+ },
+ {
+  "name": "Brunei",
+  "capital": "Bandar Seri Begawan",
+  "currencies": [
+   {
+    "code": "BND",
+    "name": "Brunei dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "SGD",
+    "name": "Singapore dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 466330,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   4.5,
+   114.66666666
+  ],
+  "flag": "/guess/api/flags/brn.svg",
+  "alpha2Code": "BN",
+  "alpha3Code": "BRN",
+  "callingCodes": [
+   "673"
+  ]
+ },
+ {
+  "name": "Bulgaria",
+  "capital": "Sofia",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 6430284,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   43,
+   25
+  ],
+  "flag": "/guess/api/flags/bgr.svg",
+  "alpha2Code": "BG",
+  "alpha3Code": "BGR",
+  "callingCodes": [
+   "359"
+  ]
+ },
+ {
+  "name": "Burkina Faso",
+  "capital": "Ouagadougou",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 24074580,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   13,
+   -2
+  ],
+  "flag": "/guess/api/flags/bfa.svg",
+  "alpha2Code": "BF",
+  "alpha3Code": "BFA",
+  "callingCodes": [
+   "226"
+  ]
+ },
+ {
+  "name": "Burundi",
+  "capital": "Gitega",
+  "currencies": [
+   {
+    "code": "BIF",
+    "name": "Burundian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 14390003,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -3.5,
+   30
+  ],
+  "flag": "/guess/api/flags/bdi.svg",
+  "alpha2Code": "BI",
+  "alpha3Code": "BDI",
+  "callingCodes": [
+   "257"
+  ]
+ },
+ {
+  "name": "Cambodia",
+  "capital": "Phnom Penh",
+  "currencies": [
+   {
+    "code": "KHR",
+    "name": "Cambodian riel",
+    "symbol": "៛"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 17847982,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   13,
+   105
+  ],
+  "flag": "/guess/api/flags/khm.svg",
+  "alpha2Code": "KH",
+  "alpha3Code": "KHM",
+  "callingCodes": [
+   "855"
+  ]
+ },
+ {
+  "name": "Cameroon",
+  "capital": "Yaoundé",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 29879337,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   6,
+   12
+  ],
+  "flag": "/guess/api/flags/cmr.svg",
+  "alpha2Code": "CM",
+  "alpha3Code": "CMR",
+  "callingCodes": [
+   "237"
+  ]
+ },
+ {
+  "name": "Canada",
+  "capital": "Ottawa",
+  "currencies": [
+   {
+    "code": "CAD",
+    "name": "Canadian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 41651653,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   60,
+   -95
+  ],
+  "flag": "/guess/api/flags/can.svg",
+  "alpha2Code": "CA",
+  "alpha3Code": "CAN",
+  "callingCodes": [
+   "1"
+  ]
+ },
+ {
+  "name": "Cape Verde",
+  "capital": "Praia",
+  "currencies": [
+   {
+    "code": "CVE",
+    "name": "Cape Verdean escudo",
+    "symbol": "Esc"
+   }
+  ],
+  "population": 527326,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   16,
+   -24
+  ],
+  "flag": "/guess/api/flags/cpv.svg",
+  "alpha2Code": "CV",
+  "alpha3Code": "CPV",
+  "callingCodes": [
+   "238"
+  ]
+ },
+ {
+  "name": "Caribbean Netherlands",
+  "capital": "Kralendijk",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   12.18,
+   -68.25
+  ],
+  "flag": "/guess/api/flags/bes.svg",
+  "alpha2Code": "BQ",
+  "alpha3Code": "BES",
+  "callingCodes": [
+   "599"
+  ]
+ },
+ {
+  "name": "Cayman Islands",
+  "capital": "George Town",
+  "currencies": [
+   {
+    "code": "KYD",
+    "name": "Cayman Islands dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 75844,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   19.5,
+   -80.5
+  ],
+  "flag": "/guess/api/flags/cym.svg",
+  "alpha2Code": "KY",
+  "alpha3Code": "CYM",
+  "callingCodes": [
+   "1345"
+  ]
+ },
+ {
+  "name": "Central African Republic",
+  "capital": "Bangui",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 5513282,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   7,
+   21
+  ],
+  "flag": "/guess/api/flags/caf.svg",
+  "alpha2Code": "CF",
+  "alpha3Code": "CAF",
+  "callingCodes": [
+   "236"
+  ]
+ },
+ {
+  "name": "Chad",
+  "capital": "N'Djamena",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 21003705,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   15,
+   19
+  ],
+  "flag": "/guess/api/flags/tcd.svg",
+  "alpha2Code": "TD",
+  "alpha3Code": "TCD",
+  "callingCodes": [
+   "235"
+  ]
+ },
+ {
+  "name": "Chile",
+  "capital": "Santiago",
+  "currencies": [
+   {
+    "code": "CLP",
+    "name": "Chilean peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 19859921,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -30,
+   -71
+  ],
+  "flag": "/guess/api/flags/chl.svg",
+  "alpha2Code": "CL",
+  "alpha3Code": "CHL",
+  "callingCodes": [
+   "56"
+  ]
+ },
+ {
+  "name": "China",
+  "capital": "Beijing",
+  "currencies": [
+   {
+    "code": "CNY",
+    "name": "Chinese yuan",
+    "symbol": "¥"
+   }
+  ],
+  "population": 1406585000,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   35,
+   105
+  ],
+  "flag": "/guess/api/flags/chn.svg",
+  "alpha2Code": "CN",
+  "alpha3Code": "CHN",
+  "callingCodes": [
+   "86"
+  ]
+ },
+ {
+  "name": "Christmas Island",
+  "capital": "Flying Fish Cove",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -10.5,
+   105.66666666
+  ],
+  "flag": "/guess/api/flags/cxr.svg",
+  "alpha2Code": "CX",
+  "alpha3Code": "CXR",
+  "callingCodes": [
+   "61"
+  ]
+ },
+ {
+  "name": "Cocos (Keeling) Islands",
+  "capital": "West Island",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -12.5,
+   96.83333333
+  ],
+  "flag": "/guess/api/flags/cck.svg",
+  "alpha2Code": "CC",
+  "alpha3Code": "CCK",
+  "callingCodes": [
+   "61"
+  ]
+ },
+ {
+  "name": "Colombia",
+  "capital": "Bogotá",
+  "currencies": [
+   {
+    "code": "COP",
+    "name": "Colombian peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 53425635,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   4,
+   -72
+  ],
+  "flag": "/guess/api/flags/col.svg",
+  "alpha2Code": "CO",
+  "alpha3Code": "COL",
+  "callingCodes": [
+   "57"
+  ]
+ },
+ {
+  "name": "Comoros",
+  "capital": "Moroni",
+  "currencies": [
+   {
+    "code": "KMF",
+    "name": "Comorian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 882847,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -12.16666666,
+   44.25
+  ],
+  "flag": "/guess/api/flags/com.svg",
+  "alpha2Code": "KM",
+  "alpha3Code": "COM",
+  "callingCodes": [
+   "269"
+  ]
+ },
+ {
+  "name": "Congo",
+  "capital": "Brazzaville",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 6484437,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -1,
+   15
+  ],
+  "flag": "/guess/api/flags/cog.svg",
+  "alpha2Code": "CG",
+  "alpha3Code": "COG",
+  "callingCodes": [
+   "242"
+  ]
+ },
+ {
+  "name": "Cook Islands",
+  "capital": "Avarua",
+  "currencies": [
+   {
+    "code": "CKD",
+    "name": "Cook Islands dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -21.23333333,
+   -159.76666666
+  ],
+  "flag": "/guess/api/flags/cok.svg",
+  "alpha2Code": "CK",
+  "alpha3Code": "COK",
+  "callingCodes": [
+   "682"
+  ]
+ },
+ {
+  "name": "Costa Rica",
+  "capital": "San José",
+  "currencies": [
+   {
+    "code": "CRC",
+    "name": "Costa Rican colón",
+    "symbol": "₡"
+   }
+  ],
+  "population": 5152950,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   10,
+   -84
+  ],
+  "flag": "/guess/api/flags/cri.svg",
+  "alpha2Code": "CR",
+  "alpha3Code": "CRI",
+  "callingCodes": [
+   "506"
+  ]
+ },
+ {
+  "name": "Croatia",
+  "capital": "Zagreb",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 3874993,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   45.16666666,
+   15.5
+  ],
+  "flag": "/guess/api/flags/hrv.svg",
+  "alpha2Code": "HR",
+  "alpha3Code": "HRV",
+  "callingCodes": [
+   "385"
+  ]
+ },
+ {
+  "name": "Cuba",
+  "capital": "Havana",
+  "currencies": [
+   {
+    "code": "CUP",
+    "name": "Cuban peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 10937203,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   21.5,
+   -80
+  ],
+  "flag": "/guess/api/flags/cub.svg",
+  "alpha2Code": "CU",
+  "alpha3Code": "CUB",
+  "callingCodes": [
+   "53"
+  ]
+ },
+ {
+  "name": "Curaçao",
+  "capital": "Willemstad",
+  "currencies": [
+   {
+    "code": "XCG",
+    "name": "Caribbean guilder",
+    "symbol": "Cg"
+   }
+  ],
+  "population": 157060,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   12.116667,
+   -68.933333
+  ],
+  "flag": "/guess/api/flags/cuw.svg",
+  "alpha2Code": "CW",
+  "alpha3Code": "CUW",
+  "callingCodes": [
+   "599"
+  ]
+ },
+ {
+  "name": "Cyprus",
+  "capital": "Nicosia",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1370754,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   35,
+   33
+  ],
+  "flag": "/guess/api/flags/cyp.svg",
+  "alpha2Code": "CY",
+  "alpha3Code": "CYP",
+  "callingCodes": [
+   "357"
+  ]
+ },
+ {
+  "name": "Czechia",
+  "capital": "Prague",
+  "currencies": [
+   {
+    "code": "CZK",
+    "name": "Czech koruna",
+    "symbol": "Kč"
+   }
+  ],
+  "population": 10912670,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   49.75,
+   15.5
+  ],
+  "flag": "/guess/api/flags/cze.svg",
+  "alpha2Code": "CZ",
+  "alpha3Code": "CZE",
+  "callingCodes": [
+   "420"
+  ]
+ },
+ {
+  "name": "DR Congo",
+  "capital": "Kinshasa",
+  "currencies": [
+   {
+    "code": "CDF",
+    "name": "Congolese franc",
+    "symbol": "FC"
+   }
+  ],
+  "population": 112832473,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   0,
+   25
+  ],
+  "flag": "/guess/api/flags/cod.svg",
+  "alpha2Code": "CD",
+  "alpha3Code": "COD",
+  "callingCodes": [
+   "243"
+  ]
+ },
+ {
+  "name": "Denmark",
+  "capital": "Copenhagen",
+  "currencies": [
+   {
+    "code": "DKK",
+    "name": "Danish krone",
+    "symbol": "kr"
+   }
+  ],
+  "population": 6009169,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   56,
+   10
+  ],
+  "flag": "/guess/api/flags/dnk.svg",
+  "alpha2Code": "DK",
+  "alpha3Code": "DNK",
+  "callingCodes": [
+   "45"
+  ]
+ },
+ {
+  "name": "Djibouti",
+  "capital": "Djibouti",
+  "currencies": [
+   {
+    "code": "DJF",
+    "name": "Djiboutian franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 1184076,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   11.5,
+   43
+  ],
+  "flag": "/guess/api/flags/dji.svg",
+  "alpha2Code": "DJ",
+  "alpha3Code": "DJI",
+  "callingCodes": [
+   "253"
+  ]
+ },
+ {
+  "name": "Dominica",
+  "capital": "Roseau",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 65871,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   15.41666666,
+   -61.33333333
+  ],
+  "flag": "/guess/api/flags/dma.svg",
+  "alpha2Code": "DM",
+  "alpha3Code": "DMA",
+  "callingCodes": [
+   "1767"
+  ]
+ },
+ {
+  "name": "Dominican Republic",
+  "capital": "Santo Domingo",
+  "currencies": [
+   {
+    "code": "DOP",
+    "name": "Dominican peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 11520487,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   19,
+   -70.66666666
+  ],
+  "flag": "/guess/api/flags/dom.svg",
+  "alpha2Code": "DO",
+  "alpha3Code": "DOM",
+  "callingCodes": [
+   "1"
+  ]
+ },
+ {
+  "name": "Ecuador",
+  "capital": "Quito",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 18289896,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -2,
+   -77.5
+  ],
+  "flag": "/guess/api/flags/ecu.svg",
+  "alpha2Code": "EC",
+  "alpha3Code": "ECU",
+  "callingCodes": [
+   "593"
+  ]
+ },
+ {
+  "name": "Egypt",
+  "capital": "Cairo",
+  "currencies": [
+   {
+    "code": "EGP",
+    "name": "Egyptian pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 118365995,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   27,
+   30
+  ],
+  "flag": "/guess/api/flags/egy.svg",
+  "alpha2Code": "EG",
+  "alpha3Code": "EGY",
+  "callingCodes": [
+   "20"
+  ]
+ },
+ {
+  "name": "El Salvador",
+  "capital": "San Salvador",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 6365503,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   13.83333333,
+   -88.91666666
+  ],
+  "flag": "/guess/api/flags/slv.svg",
+  "alpha2Code": "SV",
+  "alpha3Code": "SLV",
+  "callingCodes": [
+   "503"
+  ]
+ },
+ {
+  "name": "Equatorial Guinea",
+  "capital": "Ciudad de la Paz",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 1938431,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   2,
+   10
+  ],
+  "flag": "/guess/api/flags/gnq.svg",
+  "alpha2Code": "GQ",
+  "alpha3Code": "GNQ",
+  "callingCodes": [
+   "240"
+  ]
+ },
+ {
+  "name": "Eritrea",
+  "capital": "Asmara",
+  "currencies": [
+   {
+    "code": "ERN",
+    "name": "Eritrean nakfa",
+    "symbol": "Nfk"
+   }
+  ],
+  "population": 3607003,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   15,
+   39
+  ],
+  "flag": "/guess/api/flags/eri.svg",
+  "alpha2Code": "ER",
+  "alpha3Code": "ERI",
+  "callingCodes": [
+   "291"
+  ]
+ },
+ {
+  "name": "Estonia",
+  "capital": "Tallinn",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1365370,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   59,
+   26
+  ],
+  "flag": "/guess/api/flags/est.svg",
+  "alpha2Code": "EE",
+  "alpha3Code": "EST",
+  "callingCodes": [
+   "372"
+  ]
+ },
+ {
+  "name": "Eswatini",
+  "capital": "Lobamba",
+  "currencies": [
+   {
+    "code": "SZL",
+    "name": "Swazi lilangeni",
+    "symbol": "L"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 1256174,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -26.5,
+   31.5
+  ],
+  "flag": "/guess/api/flags/swz.svg",
+  "alpha2Code": "SZ",
+  "alpha3Code": "SWZ",
+  "callingCodes": [
+   "268"
+  ]
+ },
+ {
+  "name": "Ethiopia",
+  "capital": "Addis Ababa",
+  "currencies": [
+   {
+    "code": "ETB",
+    "name": "Ethiopian birr",
+    "symbol": "Br"
+   }
+  ],
+  "population": 135472051,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   8,
+   38
+  ],
+  "flag": "/guess/api/flags/eth.svg",
+  "alpha2Code": "ET",
+  "alpha3Code": "ETH",
+  "callingCodes": [
+   "251"
+  ]
+ },
+ {
+  "name": "Falkland Islands",
+  "capital": "Stanley",
+  "currencies": [
+   {
+    "code": "FKP",
+    "name": "Falkland Islands pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -51.75,
+   -59
+  ],
+  "flag": "/guess/api/flags/flk.svg",
+  "alpha2Code": "FK",
+  "alpha3Code": "FLK",
+  "callingCodes": [
+   "500"
+  ]
+ },
+ {
+  "name": "Faroe Islands",
+  "capital": "Tórshavn",
+  "currencies": [
+   {
+    "code": "DKK",
+    "name": "Danish krone",
+    "symbol": "kr"
+   },
+   {
+    "code": "FOK",
+    "name": "Faroese króna",
+    "symbol": "kr"
+   }
+  ],
+  "population": 54862,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   62,
+   -7
+  ],
+  "flag": "/guess/api/flags/fro.svg",
+  "alpha2Code": "FO",
+  "alpha3Code": "FRO",
+  "callingCodes": [
+   "298"
+  ]
+ },
+ {
+  "name": "Fiji",
+  "capital": "Suva",
+  "currencies": [
+   {
+    "code": "FJD",
+    "name": "Fijian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 933154,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -18,
+   175
+  ],
+  "flag": "/guess/api/flags/fji.svg",
+  "alpha2Code": "FJ",
+  "alpha3Code": "FJI",
+  "callingCodes": [
+   "679"
+  ]
+ },
+ {
+  "name": "Finland",
+  "capital": "Helsinki",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5644426,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   64,
+   26
+  ],
+  "flag": "/guess/api/flags/fin.svg",
+  "alpha2Code": "FI",
+  "alpha3Code": "FIN",
+  "callingCodes": [
+   "358"
+  ]
+ },
+ {
+  "name": "France",
+  "capital": "Paris",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 68997455,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   46,
+   2
+  ],
+  "flag": "/guess/api/flags/fra.svg",
+  "alpha2Code": "FR",
+  "alpha3Code": "FRA",
+  "callingCodes": [
+   "33"
+  ]
+ },
+ {
+  "name": "French Guiana",
+  "capital": "Cayenne",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   4,
+   -53
+  ],
+  "flag": "/guess/api/flags/guf.svg",
+  "alpha2Code": "GF",
+  "alpha3Code": "GUF",
+  "callingCodes": [
+   "594"
+  ]
+ },
+ {
+  "name": "French Polynesia",
+  "capital": "Papeetē",
+  "currencies": [
+   {
+    "code": "XPF",
+    "name": "CFP franc",
+    "symbol": "₣"
+   }
+  ],
+  "population": 282465,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -15,
+   -140
+  ],
+  "flag": "/guess/api/flags/pyf.svg",
+  "alpha2Code": "PF",
+  "alpha3Code": "PYF",
+  "callingCodes": [
+   "689"
+  ]
+ },
+ {
+  "name": "Gabon",
+  "capital": "Libreville",
+  "currencies": [
+   {
+    "code": "XAF",
+    "name": "Central African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 2593130,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -1,
+   11.75
+  ],
+  "flag": "/guess/api/flags/gab.svg",
+  "alpha2Code": "GA",
+  "alpha3Code": "GAB",
+  "callingCodes": [
+   "241"
+  ]
+ },
+ {
+  "name": "Gambia",
+  "capital": "Banjul",
+  "currencies": [
+   {
+    "code": "GMD",
+    "name": "dalasi",
+    "symbol": "D"
+   }
+  ],
+  "population": 2822093,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   13.46666666,
+   -16.56666666
+  ],
+  "flag": "/guess/api/flags/gmb.svg",
+  "alpha2Code": "GM",
+  "alpha3Code": "GMB",
+  "callingCodes": [
+   "220"
+  ]
+ },
+ {
+  "name": "Georgia",
+  "capital": "Tbilisi",
+  "currencies": [
+   {
+    "code": "GEL",
+    "name": "lari",
+    "symbol": "₾"
+   }
+  ],
+  "population": 3935766,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   42,
+   43.5
+  ],
+  "flag": "/guess/api/flags/geo.svg",
+  "alpha2Code": "GE",
+  "alpha3Code": "GEO",
+  "callingCodes": [
+   "995"
+  ]
+ },
+ {
+  "name": "Germany",
+  "capital": "Berlin",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 83522129,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   51,
+   9
+  ],
+  "flag": "/guess/api/flags/deu.svg",
+  "alpha2Code": "DE",
+  "alpha3Code": "DEU",
+  "callingCodes": [
+   "49"
+  ]
+ },
+ {
+  "name": "Ghana",
+  "capital": "Accra",
+  "currencies": [
+   {
+    "code": "GHS",
+    "name": "Ghanaian cedi",
+    "symbol": "₵"
+   }
+  ],
+  "population": 35064272,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   -2
+  ],
+  "flag": "/guess/api/flags/gha.svg",
+  "alpha2Code": "GH",
+  "alpha3Code": "GHA",
+  "callingCodes": [
+   "233"
+  ]
+ },
+ {
+  "name": "Gibraltar",
+  "capital": "Gibraltar",
+  "currencies": [
+   {
+    "code": "GIP",
+    "name": "Gibraltar pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 40126,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   36.13333333,
+   -5.35
+  ],
+  "flag": "/guess/api/flags/gib.svg",
+  "alpha2Code": "GI",
+  "alpha3Code": "GIB",
+  "callingCodes": [
+   "350"
+  ]
+ },
+ {
+  "name": "Greece",
+  "capital": "Athens",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 10369461,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   39,
+   22
+  ],
+  "flag": "/guess/api/flags/grc.svg",
+  "alpha2Code": "GR",
+  "alpha3Code": "GRC",
+  "callingCodes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Greenland",
+  "capital": "Nuuk",
+  "currencies": [
+   {
+    "code": "DKK",
+    "name": "krone",
+    "symbol": "kr."
+   }
+  ],
+  "population": 56831,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   72,
+   -40
+  ],
+  "flag": "/guess/api/flags/grl.svg",
+  "alpha2Code": "GL",
+  "alpha3Code": "GRL",
+  "callingCodes": [
+   "299"
+  ]
+ },
+ {
+  "name": "Grenada",
+  "capital": "St. George's",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 117303,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   12.11666666,
+   -61.66666666
+  ],
+  "flag": "/guess/api/flags/grd.svg",
+  "alpha2Code": "GD",
+  "alpha3Code": "GRD",
+  "callingCodes": [
+   "1473"
+  ]
+ },
+ {
+  "name": "Guadeloupe",
+  "capital": "Basse-Terre",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   16.25,
+   -61.583333
+  ],
+  "flag": "/guess/api/flags/glp.svg",
+  "alpha2Code": "GP",
+  "alpha3Code": "GLP",
+  "callingCodes": [
+   "590"
+  ]
+ },
+ {
+  "name": "Guam",
+  "capital": "Hagåtña",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 168999,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   13.46666666,
+   144.78333333
+  ],
+  "flag": "/guess/api/flags/gum.svg",
+  "alpha2Code": "GU",
+  "alpha3Code": "GUM",
+  "callingCodes": [
+   "1671"
+  ]
+ },
+ {
+  "name": "Guatemala",
+  "capital": "Guatemala City",
+  "currencies": [
+   {
+    "code": "GTQ",
+    "name": "Guatemalan quetzal",
+    "symbol": "Q"
+   }
+  ],
+  "population": 18687881,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   15.5,
+   -90.25
+  ],
+  "flag": "/guess/api/flags/gtm.svg",
+  "alpha2Code": "GT",
+  "alpha3Code": "GTM",
+  "callingCodes": [
+   "502"
+  ]
+ },
+ {
+  "name": "Guernsey",
+  "capital": "St. Peter Port",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   },
+   {
+    "code": "GGP",
+    "name": "Guernsey pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 0,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   49.46666666,
+   -2.58333333
+  ],
+  "flag": "/guess/api/flags/ggy.svg",
+  "alpha2Code": "GG",
+  "alpha3Code": "GGY",
+  "callingCodes": [
+   "44"
+  ]
+ },
+ {
+  "name": "Guinea",
+  "capital": "Conakry",
+  "currencies": [
+   {
+    "code": "GNF",
+    "name": "Guinean franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 15099727,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   11,
+   -10
+  ],
+  "flag": "/guess/api/flags/gin.svg",
+  "alpha2Code": "GN",
+  "alpha3Code": "GIN",
+  "callingCodes": [
+   "224"
+  ]
+ },
+ {
+  "name": "Guinea-Bissau",
+  "capital": "Bissau",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 2249515,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   12,
+   -15
+  ],
+  "flag": "/guess/api/flags/gnb.svg",
+  "alpha2Code": "GW",
+  "alpha3Code": "GNB",
+  "callingCodes": [
+   "245"
+  ]
+ },
+ {
+  "name": "Guyana",
+  "capital": "Georgetown",
+  "currencies": [
+   {
+    "code": "GYD",
+    "name": "Guyanese dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 835986,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   5,
+   -59
+  ],
+  "flag": "/guess/api/flags/guy.svg",
+  "alpha2Code": "GY",
+  "alpha3Code": "GUY",
+  "callingCodes": [
+   "592"
+  ]
+ },
+ {
+  "name": "Haiti",
+  "capital": "Port-au-Prince",
+  "currencies": [
+   {
+    "code": "HTG",
+    "name": "Haitian gourde",
+    "symbol": "G"
+   }
+  ],
+  "population": 11906095,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   19,
+   -72.41666666
+  ],
+  "flag": "/guess/api/flags/hti.svg",
+  "alpha2Code": "HT",
+  "alpha3Code": "HTI",
+  "callingCodes": [
+   "509"
+  ]
+ },
+ {
+  "name": "Honduras",
+  "capital": "Tegucigalpa",
+  "currencies": [
+   {
+    "code": "HNL",
+    "name": "Honduran lempira",
+    "symbol": "L"
+   }
+  ],
+  "population": 11005850,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   15,
+   -86.5
+  ],
+  "flag": "/guess/api/flags/hnd.svg",
+  "alpha2Code": "HN",
+  "alpha3Code": "HND",
+  "callingCodes": [
+   "504"
+  ]
+ },
+ {
+  "name": "Hong Kong",
+  "capital": "City of Victoria",
+  "currencies": [
+   {
+    "code": "HKD",
+    "name": "Hong Kong dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 7498900,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   22.267,
+   114.188
+  ],
+  "flag": "/guess/api/flags/hkg.svg",
+  "alpha2Code": "HK",
+  "alpha3Code": "HKG",
+  "callingCodes": [
+   "852"
+  ]
+ },
+ {
+  "name": "Hungary",
+  "capital": "Budapest",
+  "currencies": [
+   {
+    "code": "HUF",
+    "name": "Hungarian forint",
+    "symbol": "Ft"
+   }
+  ],
+  "population": 9513965,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   47,
+   20
+  ],
+  "flag": "/guess/api/flags/hun.svg",
+  "alpha2Code": "HU",
+  "alpha3Code": "HUN",
+  "callingCodes": [
+   "36"
+  ]
+ },
+ {
+  "name": "Iceland",
+  "capital": "Reykjavik",
+  "currencies": [
+   {
+    "code": "ISK",
+    "name": "Icelandic króna",
+    "symbol": "kr"
+   }
+  ],
+  "population": 391884,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   65,
+   -18
+  ],
+  "flag": "/guess/api/flags/isl.svg",
+  "alpha2Code": "IS",
+  "alpha3Code": "ISL",
+  "callingCodes": [
+   "354"
+  ]
+ },
+ {
+  "name": "India",
+  "capital": "New Delhi",
+  "currencies": [
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   }
+  ],
+  "population": 1463865525,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   20,
+   77
+  ],
+  "flag": "/guess/api/flags/ind.svg",
+  "alpha2Code": "IN",
+  "alpha3Code": "IND",
+  "callingCodes": [
+   "91"
+  ]
+ },
+ {
+  "name": "Indonesia",
+  "capital": "Jakarta",
+  "currencies": [
+   {
+    "code": "IDR",
+    "name": "Indonesian rupiah",
+    "symbol": "Rp"
+   }
+  ],
+  "population": 285721236,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   -5,
+   120
+  ],
+  "flag": "/guess/api/flags/idn.svg",
+  "alpha2Code": "ID",
+  "alpha3Code": "IDN",
+  "callingCodes": [
+   "62"
+  ]
+ },
+ {
+  "name": "Iran",
+  "capital": "Tehran",
+  "currencies": [
+   {
+    "code": "IRR",
+    "name": "Iranian rial",
+    "symbol": "﷼"
+   }
+  ],
+  "population": 92417681,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   32,
+   53
+  ],
+  "flag": "/guess/api/flags/irn.svg",
+  "alpha2Code": "IR",
+  "alpha3Code": "IRN",
+  "callingCodes": [
+   "98"
+  ]
+ },
+ {
+  "name": "Iraq",
+  "capital": "Baghdad",
+  "currencies": [
+   {
+    "code": "IQD",
+    "name": "Iraqi dinar",
+    "symbol": "د.ع"
+   }
+  ],
+  "population": 47020774,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   33,
+   44
+  ],
+  "flag": "/guess/api/flags/irq.svg",
+  "alpha2Code": "IQ",
+  "alpha3Code": "IRQ",
+  "callingCodes": [
+   "964"
+  ]
+ },
+ {
+  "name": "Ireland",
+  "capital": "Dublin",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5475422,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   53,
+   -8
+  ],
+  "flag": "/guess/api/flags/irl.svg",
+  "alpha2Code": "IE",
+  "alpha3Code": "IRL",
+  "callingCodes": [
+   "353"
+  ]
+ },
+ {
+  "name": "Isle of Man",
+  "capital": "Douglas",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   },
+   {
+    "code": "IMP",
+    "name": "Manx pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 84118,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   54.25,
+   -4.5
+  ],
+  "flag": "/guess/api/flags/imn.svg",
+  "alpha2Code": "IM",
+  "alpha3Code": "IMN",
+  "callingCodes": [
+   "44"
+  ]
+ },
+ {
+  "name": "Israel",
+  "capital": "Jerusalem",
+  "currencies": [
+   {
+    "code": "ILS",
+    "name": "Israeli new shekel",
+    "symbol": "₪"
+   }
+  ],
+  "population": 10122800,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31.47,
+   35.13
+  ],
+  "flag": "/guess/api/flags/isr.svg",
+  "alpha2Code": "IL",
+  "alpha3Code": "ISR",
+  "callingCodes": [
+   "972"
+  ]
+ },
+ {
+  "name": "Italy",
+  "capital": "Rome",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 58943146,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   42.83333333,
+   12.83333333
+  ],
+  "flag": "/guess/api/flags/ita.svg",
+  "alpha2Code": "IT",
+  "alpha3Code": "ITA",
+  "callingCodes": [
+   "39"
+  ]
+ },
+ {
+  "name": "Ivory Coast",
+  "capital": "Yamoussoukro",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 32711547,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   -5
+  ],
+  "flag": "/guess/api/flags/civ.svg",
+  "alpha2Code": "CI",
+  "alpha3Code": "CIV",
+  "callingCodes": [
+   "225"
+  ]
+ },
+ {
+  "name": "Jamaica",
+  "capital": "Kingston",
+  "currencies": [
+   {
+    "code": "JMD",
+    "name": "Jamaican dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 2837077,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.25,
+   -77.5
+  ],
+  "flag": "/guess/api/flags/jam.svg",
+  "alpha2Code": "JM",
+  "alpha3Code": "JAM",
+  "callingCodes": [
+   "1876"
+  ]
+ },
+ {
+  "name": "Japan",
+  "capital": "Tokyo",
+  "currencies": [
+   {
+    "code": "JPY",
+    "name": "Japanese yen",
+    "symbol": "¥"
+   }
+  ],
+  "population": 123366734,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   36,
+   138
+  ],
+  "flag": "/guess/api/flags/jpn.svg",
+  "alpha2Code": "JP",
+  "alpha3Code": "JPN",
+  "callingCodes": [
+   "81"
+  ]
+ },
+ {
+  "name": "Jersey",
+  "capital": "Saint Helier",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   },
+   {
+    "code": "JEP",
+    "name": "Jersey pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 0,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   49.25,
+   -2.16666666
+  ],
+  "flag": "/guess/api/flags/jey.svg",
+  "alpha2Code": "JE",
+  "alpha3Code": "JEY",
+  "callingCodes": [
+   "44"
+  ]
+ },
+ {
+  "name": "Jordan",
+  "capital": "Amman",
+  "currencies": [
+   {
+    "code": "JOD",
+    "name": "Jordanian dinar",
+    "symbol": "د.ا"
+   }
+  ],
+  "population": 11520684,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31,
+   36
+  ],
+  "flag": "/guess/api/flags/jor.svg",
+  "alpha2Code": "JO",
+  "alpha3Code": "JOR",
+  "callingCodes": [
+   "962"
+  ]
+ },
+ {
+  "name": "Kazakhstan",
+  "capital": "Astana",
+  "currencies": [
+   {
+    "code": "KZT",
+    "name": "Kazakhstani tenge",
+    "symbol": "₸"
+   }
+  ],
+  "population": 20843754,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   48,
+   68
+  ],
+  "flag": "/guess/api/flags/kaz.svg",
+  "alpha2Code": "KZ",
+  "alpha3Code": "KAZ",
+  "callingCodes": [
+   "7"
+  ]
+ },
+ {
+  "name": "Kenya",
+  "capital": "Nairobi",
+  "currencies": [
+   {
+    "code": "KES",
+    "name": "Kenyan shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 57532493,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   1,
+   38
+  ],
+  "flag": "/guess/api/flags/ken.svg",
+  "alpha2Code": "KE",
+  "alpha3Code": "KEN",
+  "callingCodes": [
+   "254"
+  ]
+ },
+ {
+  "name": "Kiribati",
+  "capital": "South Tarawa",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "KID",
+    "name": "Kiribati dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 136488,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   1.41666666,
+   173
+  ],
+  "flag": "/guess/api/flags/kir.svg",
+  "alpha2Code": "KI",
+  "alpha3Code": "KIR",
+  "callingCodes": [
+   "686"
+  ]
+ },
+ {
+  "name": "Kosovo",
+  "capital": "Pristina",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   42.666667,
+   21.166667
+  ],
+  "flag": "/guess/api/flags/unk.svg",
+  "alpha2Code": "XK",
+  "alpha3Code": "UNK",
+  "callingCodes": [
+   "383"
+  ]
+ },
+ {
+  "name": "Kuwait",
+  "capital": "Kuwait City",
+  "currencies": [
+   {
+    "code": "KWD",
+    "name": "Kuwaiti dinar",
+    "symbol": "د.ك"
+   }
+  ],
+  "population": 4865298,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   29.5,
+   45.75
+  ],
+  "flag": "/guess/api/flags/kwt.svg",
+  "alpha2Code": "KW",
+  "alpha3Code": "KWT",
+  "callingCodes": [
+   "965"
+  ]
+ },
+ {
+  "name": "Kyrgyzstan",
+  "capital": "Bishkek",
+  "currencies": [
+   {
+    "code": "KGS",
+    "name": "Kyrgyzstani som",
+    "symbol": "с"
+   }
+  ],
+  "population": 7343064,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   41,
+   75
+  ],
+  "flag": "/guess/api/flags/kgz.svg",
+  "alpha2Code": "KG",
+  "alpha3Code": "KGZ",
+  "callingCodes": [
+   "996"
+  ]
+ },
+ {
+  "name": "Laos",
+  "capital": "Vientiane",
+  "currencies": [
+   {
+    "code": "LAK",
+    "name": "Lao kip",
+    "symbol": "₭"
+   }
+  ],
+  "population": 7873046,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   18,
+   105
+  ],
+  "flag": "/guess/api/flags/lao.svg",
+  "alpha2Code": "LA",
+  "alpha3Code": "LAO",
+  "callingCodes": [
+   "856"
+  ]
+ },
+ {
+  "name": "Latvia",
+  "capital": "Riga",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 1852831,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   57,
+   25
+  ],
+  "flag": "/guess/api/flags/lva.svg",
+  "alpha2Code": "LV",
+  "alpha3Code": "LVA",
+  "callingCodes": [
+   "371"
+  ]
+ },
+ {
+  "name": "Lebanon",
+  "capital": "Beirut",
+  "currencies": [
+   {
+    "code": "LBP",
+    "name": "Lebanese pound",
+    "symbol": "ل.ل"
+   }
+  ],
+  "population": 5849421,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   33.83333333,
+   35.83333333
+  ],
+  "flag": "/guess/api/flags/lbn.svg",
+  "alpha2Code": "LB",
+  "alpha3Code": "LBN",
+  "callingCodes": [
+   "961"
+  ]
+ },
+ {
+  "name": "Lesotho",
+  "capital": "Maseru",
+  "currencies": [
+   {
+    "code": "LSL",
+    "name": "Lesotho loti",
+    "symbol": "L"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 2363325,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -29.5,
+   28.5
+  ],
+  "flag": "/guess/api/flags/lso.svg",
+  "alpha2Code": "LS",
+  "alpha3Code": "LSO",
+  "callingCodes": [
+   "266"
+  ]
+ },
+ {
+  "name": "Liberia",
+  "capital": "Monrovia",
+  "currencies": [
+   {
+    "code": "LRD",
+    "name": "Liberian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 5731206,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   6.5,
+   -9.5
+  ],
+  "flag": "/guess/api/flags/lbr.svg",
+  "alpha2Code": "LR",
+  "alpha3Code": "LBR",
+  "callingCodes": [
+   "231"
+  ]
+ },
+ {
+  "name": "Libya",
+  "capital": "Tripoli",
+  "currencies": [
+   {
+    "code": "LYD",
+    "name": "Libyan dinar",
+    "symbol": "د.ل"
+   }
+  ],
+  "population": 7458555,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   25,
+   17
+  ],
+  "flag": "/guess/api/flags/lby.svg",
+  "alpha2Code": "LY",
+  "alpha3Code": "LBY",
+  "callingCodes": [
+   "218"
+  ]
+ },
+ {
+  "name": "Liechtenstein",
+  "capital": "Vaduz",
+  "currencies": [
+   {
+    "code": "CHF",
+    "name": "Swiss franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 41057,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   47.26666666,
+   9.53333333
+  ],
+  "flag": "/guess/api/flags/lie.svg",
+  "alpha2Code": "LI",
+  "alpha3Code": "LIE",
+  "callingCodes": [
+   "423"
+  ]
+ },
+ {
+  "name": "Lithuania",
+  "capital": "Vilnius",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 2889128,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   56,
+   24
+  ],
+  "flag": "/guess/api/flags/ltu.svg",
+  "alpha2Code": "LT",
+  "alpha3Code": "LTU",
+  "callingCodes": [
+   "370"
+  ]
+ },
+ {
+  "name": "Luxembourg",
+  "capital": "Luxembourg",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 686466,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   49.75,
+   6.16666666
+  ],
+  "flag": "/guess/api/flags/lux.svg",
+  "alpha2Code": "LU",
+  "alpha3Code": "LUX",
+  "callingCodes": [
+   "352"
+  ]
+ },
+ {
+  "name": "Madagascar",
+  "capital": "Antananarivo",
+  "currencies": [
+   {
+    "code": "MGA",
+    "name": "Malagasy ariary",
+    "symbol": "Ar"
+   }
+  ],
+  "population": 32740678,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20,
+   47
+  ],
+  "flag": "/guess/api/flags/mdg.svg",
+  "alpha2Code": "MG",
+  "alpha3Code": "MDG",
+  "callingCodes": [
+   "261"
+  ]
+ },
+ {
+  "name": "Malawi",
+  "capital": "Lilongwe",
+  "currencies": [
+   {
+    "code": "MWK",
+    "name": "Malawian kwacha",
+    "symbol": "MK"
+   }
+  ],
+  "population": 22216120,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -13.5,
+   34
+  ],
+  "flag": "/guess/api/flags/mwi.svg",
+  "alpha2Code": "MW",
+  "alpha3Code": "MWI",
+  "callingCodes": [
+   "265"
+  ]
+ },
+ {
+  "name": "Malaysia",
+  "capital": "Kuala Lumpur",
+  "currencies": [
+   {
+    "code": "MYR",
+    "name": "Malaysian ringgit",
+    "symbol": "RM"
+   }
+  ],
+  "population": 35977838,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   2.5,
+   112.5
+  ],
+  "flag": "/guess/api/flags/mys.svg",
+  "alpha2Code": "MY",
+  "alpha3Code": "MYS",
+  "callingCodes": [
+   "60"
+  ]
+ },
+ {
+  "name": "Maldives",
+  "capital": "Malé",
+  "currencies": [
+   {
+    "code": "MVR",
+    "name": "Maldivian rufiyaa",
+    "symbol": ".ރ"
+   }
+  ],
+  "population": 529676,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   3.25,
+   73
+  ],
+  "flag": "/guess/api/flags/mdv.svg",
+  "alpha2Code": "MV",
+  "alpha3Code": "MDV",
+  "callingCodes": [
+   "960"
+  ]
+ },
+ {
+  "name": "Mali",
+  "capital": "Bamako",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 25198821,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   17,
+   -4
+  ],
+  "flag": "/guess/api/flags/mli.svg",
+  "alpha2Code": "ML",
+  "alpha3Code": "MLI",
+  "callingCodes": [
+   "223"
+  ]
+ },
+ {
+  "name": "Malta",
+  "capital": "Valletta",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 581252,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   35.83333333,
+   14.58333333
+  ],
+  "flag": "/guess/api/flags/mlt.svg",
+  "alpha2Code": "MT",
+  "alpha3Code": "MLT",
+  "callingCodes": [
+   "356"
+  ]
+ },
+ {
+  "name": "Marshall Islands",
+  "capital": "Majuro",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 36282,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   9,
+   168
+  ],
+  "flag": "/guess/api/flags/mhl.svg",
+  "alpha2Code": "MH",
+  "alpha3Code": "MHL",
+  "callingCodes": [
+   "692"
+  ]
+ },
+ {
+  "name": "Martinique",
+  "capital": "Fort-de-France",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   14.666667,
+   -61
+  ],
+  "flag": "/guess/api/flags/mtq.svg",
+  "alpha2Code": "MQ",
+  "alpha3Code": "MTQ",
+  "callingCodes": [
+   "596"
+  ]
+ },
+ {
+  "name": "Mauritania",
+  "capital": "Nouakchott",
+  "currencies": [
+   {
+    "code": "MRU",
+    "name": "Mauritanian ouguiya",
+    "symbol": "UM"
+   }
+  ],
+  "population": 5315065,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   20,
+   -12
+  ],
+  "flag": "/guess/api/flags/mrt.svg",
+  "alpha2Code": "MR",
+  "alpha3Code": "MRT",
+  "callingCodes": [
+   "222"
+  ]
+ },
+ {
+  "name": "Mauritius",
+  "capital": "Port Louis",
+  "currencies": [
+   {
+    "code": "MUR",
+    "name": "Mauritian rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 1243741,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20.28333333,
+   57.55
+  ],
+  "flag": "/guess/api/flags/mus.svg",
+  "alpha2Code": "MU",
+  "alpha3Code": "MUS",
+  "callingCodes": [
+   "230"
+  ]
+ },
+ {
+  "name": "Mayotte",
+  "capital": "Mamoudzou",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -12.83333333,
+   45.16666666
+  ],
+  "flag": "/guess/api/flags/myt.svg",
+  "alpha2Code": "YT",
+  "alpha3Code": "MYT",
+  "callingCodes": [
+   "262"
+  ]
+ },
+ {
+  "name": "Mexico",
+  "capital": "Mexico City",
+  "currencies": [
+   {
+    "code": "MXN",
+    "name": "Mexican peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 131946900,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   23,
+   -102
+  ],
+  "flag": "/guess/api/flags/mex.svg",
+  "alpha2Code": "MX",
+  "alpha3Code": "MEX",
+  "callingCodes": [
+   "52"
+  ]
+ },
+ {
+  "name": "Micronesia",
+  "capital": "Palikir",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 113683,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   6.91666666,
+   158.25
+  ],
+  "flag": "/guess/api/flags/fsm.svg",
+  "alpha2Code": "FM",
+  "alpha3Code": "FSM",
+  "callingCodes": [
+   "691"
+  ]
+ },
+ {
+  "name": "Moldova",
+  "capital": "Chișinău",
+  "currencies": [
+   {
+    "code": "MDL",
+    "name": "Moldovan leu",
+    "symbol": "L"
+   }
+  ],
+  "population": 2377108,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   47,
+   29
+  ],
+  "flag": "/guess/api/flags/mda.svg",
+  "alpha2Code": "MD",
+  "alpha3Code": "MDA",
+  "callingCodes": [
+   "373"
+  ]
+ },
+ {
+  "name": "Monaco",
+  "capital": "Monaco",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 38341,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   43.73333333,
+   7.4
+  ],
+  "flag": "/guess/api/flags/mco.svg",
+  "alpha2Code": "MC",
+  "alpha3Code": "MCO",
+  "callingCodes": [
+   "377"
+  ]
+ },
+ {
+  "name": "Mongolia",
+  "capital": "Ulan Bator",
+  "currencies": [
+   {
+    "code": "MNT",
+    "name": "Mongolian tögrög",
+    "symbol": "₮"
+   }
+  ],
+  "population": 3572835,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   46,
+   105
+  ],
+  "flag": "/guess/api/flags/mng.svg",
+  "alpha2Code": "MN",
+  "alpha3Code": "MNG",
+  "callingCodes": [
+   "976"
+  ]
+ },
+ {
+  "name": "Montenegro",
+  "capital": "Podgorica",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 623115,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   42.5,
+   19.3
+  ],
+  "flag": "/guess/api/flags/mne.svg",
+  "alpha2Code": "ME",
+  "alpha3Code": "MNE",
+  "callingCodes": [
+   "382"
+  ]
+ },
+ {
+  "name": "Montserrat",
+  "capital": "Plymouth",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   16.75,
+   -62.2
+  ],
+  "flag": "/guess/api/flags/msr.svg",
+  "alpha2Code": "MS",
+  "alpha3Code": "MSR",
+  "callingCodes": [
+   "1664"
+  ]
+ },
+ {
+  "name": "Morocco",
+  "capital": "Rabat",
+  "currencies": [
+   {
+    "code": "MAD",
+    "name": "Moroccan dirham",
+    "symbol": "د.م."
+   }
+  ],
+  "population": 38430770,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   32,
+   -5
+  ],
+  "flag": "/guess/api/flags/mar.svg",
+  "alpha2Code": "MA",
+  "alpha3Code": "MAR",
+  "callingCodes": [
+   "212"
+  ]
+ },
+ {
+  "name": "Mozambique",
+  "capital": "Maputo",
+  "currencies": [
+   {
+    "code": "MZN",
+    "name": "Mozambican metical",
+    "symbol": "MT"
+   }
+  ],
+  "population": 35631653,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -18.25,
+   35
+  ],
+  "flag": "/guess/api/flags/moz.svg",
+  "alpha2Code": "MZ",
+  "alpha3Code": "MOZ",
+  "callingCodes": [
+   "258"
+  ]
+ },
+ {
+  "name": "Myanmar",
+  "capital": "Naypyidaw",
+  "currencies": [
+   {
+    "code": "MMK",
+    "name": "Burmese kyat",
+    "symbol": "Ks"
+   }
+  ],
+  "population": 54850648,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   22,
+   98
+  ],
+  "flag": "/guess/api/flags/mmr.svg",
+  "alpha2Code": "MM",
+  "alpha3Code": "MMR",
+  "callingCodes": [
+   "95"
+  ]
+ },
+ {
+  "name": "Namibia",
+  "capital": "Windhoek",
+  "currencies": [
+   {
+    "code": "NAD",
+    "name": "Namibian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 3092816,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -22,
+   17
+  ],
+  "flag": "/guess/api/flags/nam.svg",
+  "alpha2Code": "NA",
+  "alpha3Code": "NAM",
+  "callingCodes": [
+   "264"
+  ]
+ },
+ {
+  "name": "Nauru",
+  "capital": "Yaren",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 12025,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   -0.53333333,
+   166.91666666
+  ],
+  "flag": "/guess/api/flags/nru.svg",
+  "alpha2Code": "NR",
+  "alpha3Code": "NRU",
+  "callingCodes": [
+   "674"
+  ]
+ },
+ {
+  "name": "Nepal",
+  "capital": "Kathmandu",
+  "currencies": [
+   {
+    "code": "NPR",
+    "name": "Nepalese rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 29618118,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   28,
+   84
+  ],
+  "flag": "/guess/api/flags/npl.svg",
+  "alpha2Code": "NP",
+  "alpha3Code": "NPL",
+  "callingCodes": [
+   "977"
+  ]
+ },
+ {
+  "name": "Netherlands",
+  "capital": "Amsterdam",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 18087118,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   52.5,
+   5.75
+  ],
+  "flag": "/guess/api/flags/nld.svg",
+  "alpha2Code": "NL",
+  "alpha3Code": "NLD",
+  "callingCodes": [
+   "31"
+  ]
+ },
+ {
+  "name": "New Caledonia",
+  "capital": "Nouméa",
+  "currencies": [
+   {
+    "code": "XPF",
+    "name": "CFP franc",
+    "symbol": "₣"
+   }
+  ],
+  "population": 295333,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -21.5,
+   165.5
+  ],
+  "flag": "/guess/api/flags/ncl.svg",
+  "alpha2Code": "NC",
+  "alpha3Code": "NCL",
+  "callingCodes": [
+   "687"
+  ]
+ },
+ {
+  "name": "New Zealand",
+  "capital": "Wellington",
+  "currencies": [
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 5324700,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -41,
+   174
+  ],
+  "flag": "/guess/api/flags/nzl.svg",
+  "alpha2Code": "NZ",
+  "alpha3Code": "NZL",
+  "callingCodes": [
+   "64"
+  ]
+ },
+ {
+  "name": "Nicaragua",
+  "capital": "Managua",
+  "currencies": [
+   {
+    "code": "NIO",
+    "name": "Nicaraguan córdoba",
+    "symbol": "C$"
+   }
+  ],
+  "population": 7007502,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   13,
+   -85
+  ],
+  "flag": "/guess/api/flags/nic.svg",
+  "alpha2Code": "NI",
+  "alpha3Code": "NIC",
+  "callingCodes": [
+   "505"
+  ]
+ },
+ {
+  "name": "Niger",
+  "capital": "Niamey",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 27917831,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   16,
+   8
+  ],
+  "flag": "/guess/api/flags/ner.svg",
+  "alpha2Code": "NE",
+  "alpha3Code": "NER",
+  "callingCodes": [
+   "227"
+  ]
+ },
+ {
+  "name": "Nigeria",
+  "capital": "Abuja",
+  "currencies": [
+   {
+    "code": "NGN",
+    "name": "Nigerian naira",
+    "symbol": "₦"
+   }
+  ],
+  "population": 237527782,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   10,
+   8
+  ],
+  "flag": "/guess/api/flags/nga.svg",
+  "alpha2Code": "NG",
+  "alpha3Code": "NGA",
+  "callingCodes": [
+   "234"
+  ]
+ },
+ {
+  "name": "Niue",
+  "capital": "Alofi",
+  "currencies": [
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -19.03333333,
+   -169.86666666
+  ],
+  "flag": "/guess/api/flags/niu.svg",
+  "alpha2Code": "NU",
+  "alpha3Code": "NIU",
+  "callingCodes": [
+   "683"
+  ]
+ },
+ {
+  "name": "Norfolk Island",
+  "capital": "Kingston",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -29.03333333,
+   167.95
+  ],
+  "flag": "/guess/api/flags/nfk.svg",
+  "alpha2Code": "NF",
+  "alpha3Code": "NFK",
+  "callingCodes": [
+   "672"
+  ]
+ },
+ {
+  "name": "North Korea",
+  "capital": "Pyongyang",
+  "currencies": [
+   {
+    "code": "KPW",
+    "name": "North Korean won",
+    "symbol": "₩"
+   }
+  ],
+  "population": 26571036,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   40,
+   127
+  ],
+  "flag": "/guess/api/flags/prk.svg",
+  "alpha2Code": "KP",
+  "alpha3Code": "PRK",
+  "callingCodes": [
+   "850"
+  ]
+ },
+ {
+  "name": "North Macedonia",
+  "capital": "Skopje",
+  "currencies": [
+   {
+    "code": "MKD",
+    "name": "denar",
+    "symbol": "den"
+   }
+  ],
+  "population": 1820509,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   41.83333333,
+   22
+  ],
+  "flag": "/guess/api/flags/mkd.svg",
+  "alpha2Code": "MK",
+  "alpha3Code": "MKD",
+  "callingCodes": [
+   "389"
+  ]
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "capital": "Saipan",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 43541,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   15.2,
+   145.75
+  ],
+  "flag": "/guess/api/flags/mnp.svg",
+  "alpha2Code": "MP",
+  "alpha3Code": "MNP",
+  "callingCodes": [
+   "1670"
+  ]
+ },
+ {
+  "name": "Norway",
+  "capital": "Oslo",
+  "currencies": [
+   {
+    "code": "NOK",
+    "name": "Norwegian krone",
+    "symbol": "kr"
+   }
+  ],
+  "population": 5610870,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   62,
+   10
+  ],
+  "flag": "/guess/api/flags/nor.svg",
+  "alpha2Code": "NO",
+  "alpha3Code": "NOR",
+  "callingCodes": [
+   "47"
+  ]
+ },
+ {
+  "name": "Oman",
+  "capital": "Muscat",
+  "currencies": [
+   {
+    "code": "OMR",
+    "name": "Omani rial",
+    "symbol": "ر.ع."
+   }
+  ],
+  "population": 5494691,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   21,
+   57
+  ],
+  "flag": "/guess/api/flags/omn.svg",
+  "alpha2Code": "OM",
+  "alpha3Code": "OMN",
+  "callingCodes": [
+   "968"
+  ]
+ },
+ {
+  "name": "Pakistan",
+  "capital": "Islamabad",
+  "currencies": [
+   {
+    "code": "PKR",
+    "name": "Pakistani rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 255219554,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   30,
+   70
+  ],
+  "flag": "/guess/api/flags/pak.svg",
+  "alpha2Code": "PK",
+  "alpha3Code": "PAK",
+  "callingCodes": [
+   "92"
+  ]
+ },
+ {
+  "name": "Palau",
+  "capital": "Ngerulmud",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 17663,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   7.5,
+   134.5
+  ],
+  "flag": "/guess/api/flags/plw.svg",
+  "alpha2Code": "PW",
+  "alpha3Code": "PLW",
+  "callingCodes": [
+   "680"
+  ]
+ },
+ {
+  "name": "Palestine",
+  "capital": "Ramallah",
+  "currencies": [
+   {
+    "code": "EGP",
+    "name": "Egyptian pound",
+    "symbol": "E£"
+   },
+   {
+    "code": "ILS",
+    "name": "Israeli new shekel",
+    "symbol": "₪"
+   },
+   {
+    "code": "JOD",
+    "name": "Jordanian dinar",
+    "symbol": "JD"
+   }
+  ],
+  "population": 5413596,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31.9,
+   35.2
+  ],
+  "flag": "/guess/api/flags/pse.svg",
+  "alpha2Code": "PS",
+  "alpha3Code": "PSE",
+  "callingCodes": [
+   "970"
+  ]
+ },
+ {
+  "name": "Panama",
+  "capital": "Panama City",
+  "currencies": [
+   {
+    "code": "PAB",
+    "name": "Panamanian balboa",
+    "symbol": "B/."
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 4571189,
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   9,
+   -80
+  ],
+  "flag": "/guess/api/flags/pan.svg",
+  "alpha2Code": "PA",
+  "alpha3Code": "PAN",
+  "callingCodes": [
+   "507"
+  ]
+ },
+ {
+  "name": "Papua New Guinea",
+  "capital": "Port Moresby",
+  "currencies": [
+   {
+    "code": "PGK",
+    "name": "Papua New Guinean kina",
+    "symbol": "K"
+   }
+  ],
+  "population": 10762817,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -6,
+   147
+  ],
+  "flag": "/guess/api/flags/png.svg",
+  "alpha2Code": "PG",
+  "alpha3Code": "PNG",
+  "callingCodes": [
+   "675"
+  ]
+ },
+ {
+  "name": "Paraguay",
+  "capital": "Asunción",
+  "currencies": [
+   {
+    "code": "PYG",
+    "name": "Paraguayan guaraní",
+    "symbol": "₲"
+   }
+  ],
+  "population": 7013078,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -23,
+   -58
+  ],
+  "flag": "/guess/api/flags/pry.svg",
+  "alpha2Code": "PY",
+  "alpha3Code": "PRY",
+  "callingCodes": [
+   "595"
+  ]
+ },
+ {
+  "name": "Peru",
+  "capital": "Lima",
+  "currencies": [
+   {
+    "code": "PEN",
+    "name": "Peruvian sol",
+    "symbol": "S/."
+   }
+  ],
+  "population": 34576665,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -10,
+   -76
+  ],
+  "flag": "/guess/api/flags/per.svg",
+  "alpha2Code": "PE",
+  "alpha3Code": "PER",
+  "callingCodes": [
+   "51"
+  ]
+ },
+ {
+  "name": "Philippines",
+  "capital": "Manila",
+  "currencies": [
+   {
+    "code": "PHP",
+    "name": "Philippine peso",
+    "symbol": "₱"
+   }
+  ],
+  "population": 116786962,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   13,
+   122
+  ],
+  "flag": "/guess/api/flags/phl.svg",
+  "alpha2Code": "PH",
+  "alpha3Code": "PHL",
+  "callingCodes": [
+   "63"
+  ]
+ },
+ {
+  "name": "Pitcairn Islands",
+  "capital": "Adamstown",
+  "currencies": [
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -25.06666666,
+   -130.1
+  ],
+  "flag": "/guess/api/flags/pcn.svg",
+  "alpha2Code": "PN",
+  "alpha3Code": "PCN",
+  "callingCodes": [
+   "64"
+  ]
+ },
+ {
+  "name": "Poland",
+  "capital": "Warsaw",
+  "currencies": [
+   {
+    "code": "PLN",
+    "name": "Polish złoty",
+    "symbol": "zł"
+   }
+  ],
+  "population": 36415130,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   52,
+   20
+  ],
+  "flag": "/guess/api/flags/pol.svg",
+  "alpha2Code": "PL",
+  "alpha3Code": "POL",
+  "callingCodes": [
+   "48"
+  ]
+ },
+ {
+  "name": "Portugal",
+  "capital": "Lisbon",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 11405627,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   39.5,
+   -8
+  ],
+  "flag": "/guess/api/flags/prt.svg",
+  "alpha2Code": "PT",
+  "alpha3Code": "PRT",
+  "callingCodes": [
+   "351"
+  ]
+ },
+ {
+  "name": "Puerto Rico",
+  "capital": "San Juan",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 3184835,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.25,
+   -66.5
+  ],
+  "flag": "/guess/api/flags/pri.svg",
+  "alpha2Code": "PR",
+  "alpha3Code": "PRI",
+  "callingCodes": [
+   "1"
+  ]
+ },
+ {
+  "name": "Qatar",
+  "capital": "Doha",
+  "currencies": [
+   {
+    "code": "QAR",
+    "name": "Qatari riyal",
+    "symbol": "ر.ق"
+   }
+  ],
+  "population": 2873401,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   25.5,
+   51.25
+  ],
+  "flag": "/guess/api/flags/qat.svg",
+  "alpha2Code": "QA",
+  "alpha3Code": "QAT",
+  "callingCodes": [
+   "974"
+  ]
+ },
+ {
+  "name": "Romania",
+  "capital": "Bucharest",
+  "currencies": [
+   {
+    "code": "RON",
+    "name": "Romanian leu",
+    "symbol": "lei"
+   }
+  ],
+  "population": 19042237,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   46,
+   25
+  ],
+  "flag": "/guess/api/flags/rou.svg",
+  "alpha2Code": "RO",
+  "alpha3Code": "ROU",
+  "callingCodes": [
+   "40"
+  ]
+ },
+ {
+  "name": "Russia",
+  "capital": "Moscow",
+  "currencies": [
+   {
+    "code": "RUB",
+    "name": "Russian ruble",
+    "symbol": "₽"
+   }
+  ],
+  "population": 143513328,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   60,
+   100
+  ],
+  "flag": "/guess/api/flags/rus.svg",
+  "alpha2Code": "RU",
+  "alpha3Code": "RUS",
+  "callingCodes": [
+   "7"
+  ]
+ },
+ {
+  "name": "Rwanda",
+  "capital": "Kigali",
+  "currencies": [
+   {
+    "code": "RWF",
+    "name": "Rwandan franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 14569341,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -2,
+   30
+  ],
+  "flag": "/guess/api/flags/rwa.svg",
+  "alpha2Code": "RW",
+  "alpha3Code": "RWA",
+  "callingCodes": [
+   "250"
+  ]
+ },
+ {
+  "name": "Réunion",
+  "capital": "Saint-Denis",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -21.15,
+   55.5
+  ],
+  "flag": "/guess/api/flags/reu.svg",
+  "alpha2Code": "RE",
+  "alpha3Code": "REU",
+  "callingCodes": [
+   "262"
+  ]
+ },
+ {
+  "name": "Saint Barthélemy",
+  "capital": "Gustavia",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.5,
+   -63.41666666
+  ],
+  "flag": "/guess/api/flags/blm.svg",
+  "alpha2Code": "BL",
+  "alpha3Code": "BLM",
+  "callingCodes": [
+   "590"
+  ]
+ },
+ {
+  "name": "Saint Helena, Ascension and Tristan da Cunha",
+  "capital": "Jamestown",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "Pound sterling",
+    "symbol": "£"
+   },
+   {
+    "code": "SHP",
+    "name": "Saint Helena pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 0,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   -15.95,
+   -5.72
+  ],
+  "flag": "/guess/api/flags/shn.svg",
+  "alpha2Code": "SH",
+  "alpha3Code": "SHN",
+  "callingCodes": [
+   "2"
+  ]
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "capital": "Basseterre",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 46922,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   17.33333333,
+   -62.75
+  ],
+  "flag": "/guess/api/flags/kna.svg",
+  "alpha2Code": "KN",
+  "alpha3Code": "KNA",
+  "callingCodes": [
+   "1869"
+  ]
+ },
+ {
+  "name": "Saint Lucia",
+  "capital": "Castries",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 180149,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.88333333,
+   -60.96666666
+  ],
+  "flag": "/guess/api/flags/lca.svg",
+  "alpha2Code": "LC",
+  "alpha3Code": "LCA",
+  "callingCodes": [
+   "1758"
+  ]
+ },
+ {
+  "name": "Saint Martin",
+  "capital": "Marigot",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 24941,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.08333333,
+   -63.95
+  ],
+  "flag": "/guess/api/flags/maf.svg",
+  "alpha2Code": "MF",
+  "alpha3Code": "MAF",
+  "callingCodes": [
+   "590"
+  ]
+ },
+ {
+  "name": "Saint Pierre and Miquelon",
+  "capital": "Saint-Pierre",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   46.83333333,
+   -56.33333333
+  ],
+  "flag": "/guess/api/flags/spm.svg",
+  "alpha2Code": "PM",
+  "alpha3Code": "SPM",
+  "callingCodes": [
+   "508"
+  ]
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "capital": "Kingstown",
+  "currencies": [
+   {
+    "code": "XCD",
+    "name": "Eastern Caribbean dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 99924,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.25,
+   -61.2
+  ],
+  "flag": "/guess/api/flags/vct.svg",
+  "alpha2Code": "VC",
+  "alpha3Code": "VCT",
+  "callingCodes": [
+   "1784"
+  ]
+ },
+ {
+  "name": "Samoa",
+  "capital": "Apia",
+  "currencies": [
+   {
+    "code": "WST",
+    "name": "Samoan tālā",
+    "symbol": "T"
+   }
+  ],
+  "population": 219306,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -13.58333333,
+   -172.33333333
+  ],
+  "flag": "/guess/api/flags/wsm.svg",
+  "alpha2Code": "WS",
+  "alpha3Code": "WSM",
+  "callingCodes": [
+   "685"
+  ]
+ },
+ {
+  "name": "San Marino",
+  "capital": "City of San Marino",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 34109,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   43.76666666,
+   12.41666666
+  ],
+  "flag": "/guess/api/flags/smr.svg",
+  "alpha2Code": "SM",
+  "alpha3Code": "SMR",
+  "callingCodes": [
+   "378"
+  ]
+ },
+ {
+  "name": "Saudi Arabia",
+  "capital": "Riyadh",
+  "currencies": [
+   {
+    "code": "SAR",
+    "name": "Saudi riyal",
+    "symbol": "ر.س"
+   }
+  ],
+  "population": 36973555,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   25,
+   45
+  ],
+  "flag": "/guess/api/flags/sau.svg",
+  "alpha2Code": "SA",
+  "alpha3Code": "SAU",
+  "callingCodes": [
+   "966"
+  ]
+ },
+ {
+  "name": "Senegal",
+  "capital": "Dakar",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 18931966,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   14,
+   -14
+  ],
+  "flag": "/guess/api/flags/sen.svg",
+  "alpha2Code": "SN",
+  "alpha3Code": "SEN",
+  "callingCodes": [
+   "221"
+  ]
+ },
+ {
+  "name": "Serbia",
+  "capital": "Belgrade",
+  "currencies": [
+   {
+    "code": "RSD",
+    "name": "Serbian dinar",
+    "symbol": "дин."
+   }
+  ],
+  "population": 6549901,
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   44,
+   21
+  ],
+  "flag": "/guess/api/flags/srb.svg",
+  "alpha2Code": "RS",
+  "alpha3Code": "SRB",
+  "callingCodes": [
+   "381"
+  ]
+ },
+ {
+  "name": "Seychelles",
+  "capital": "Victoria",
+  "currencies": [
+   {
+    "code": "SCR",
+    "name": "Seychellois rupee",
+    "symbol": "₨"
+   }
+  ],
+  "population": 122730,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -4.58333333,
+   55.66666666
+  ],
+  "flag": "/guess/api/flags/syc.svg",
+  "alpha2Code": "SC",
+  "alpha3Code": "SYC",
+  "callingCodes": [
+   "248"
+  ]
+ },
+ {
+  "name": "Sierra Leone",
+  "capital": "Freetown",
+  "currencies": [
+   {
+    "code": "SLE",
+    "name": "Sierra Leonean leone",
+    "symbol": "Le"
+   }
+  ],
+  "population": 8819794,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8.5,
+   -11.5
+  ],
+  "flag": "/guess/api/flags/sle.svg",
+  "alpha2Code": "SL",
+  "alpha3Code": "SLE",
+  "callingCodes": [
+   "232"
+  ]
+ },
+ {
+  "name": "Singapore",
+  "capital": "Singapore",
+  "currencies": [
+   {
+    "code": "SGD",
+    "name": "Singapore dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 6111175,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   1.36666666,
+   103.8
+  ],
+  "flag": "/guess/api/flags/sgp.svg",
+  "alpha2Code": "SG",
+  "alpha3Code": "SGP",
+  "callingCodes": [
+   "65"
+  ]
+ },
+ {
+  "name": "Sint Maarten",
+  "capital": "Philipsburg",
+  "currencies": [
+   {
+    "code": "XCG",
+    "name": "Caribbean guilder",
+    "symbol": "Cg"
+   }
+  ],
+  "population": 43923,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.033333,
+   -63.05
+  ],
+  "flag": "/guess/api/flags/sxm.svg",
+  "alpha2Code": "SX",
+  "alpha3Code": "SXM",
+  "callingCodes": [
+   "1721"
+  ]
+ },
+ {
+  "name": "Slovakia",
+  "capital": "Bratislava",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 5414429,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   48.66666666,
+   19.5
+  ],
+  "flag": "/guess/api/flags/svk.svg",
+  "alpha2Code": "SK",
+  "alpha3Code": "SVK",
+  "callingCodes": [
+   "421"
+  ]
+ },
+ {
+  "name": "Slovenia",
+  "capital": "Ljubljana",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 2132979,
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   46.11666666,
+   14.81666666
+  ],
+  "flag": "/guess/api/flags/svn.svg",
+  "alpha2Code": "SI",
+  "alpha3Code": "SVN",
+  "callingCodes": [
+   "386"
+  ]
+ },
+ {
+  "name": "Solomon Islands",
+  "capital": "Honiara",
+  "currencies": [
+   {
+    "code": "SBD",
+    "name": "Solomon Islands dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 838645,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -8,
+   159
+  ],
+  "flag": "/guess/api/flags/slb.svg",
+  "alpha2Code": "SB",
+  "alpha3Code": "SLB",
+  "callingCodes": [
+   "677"
+  ]
+ },
+ {
+  "name": "Somalia",
+  "capital": "Mogadishu",
+  "currencies": [
+   {
+    "code": "SOS",
+    "name": "Somali shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 19654739,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   10,
+   49
+  ],
+  "flag": "/guess/api/flags/som.svg",
+  "alpha2Code": "SO",
+  "alpha3Code": "SOM",
+  "callingCodes": [
+   "252"
+  ]
+ },
+ {
+  "name": "South Africa",
+  "capital": "Pretoria",
+  "currencies": [
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  ],
+  "population": 64747319,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -29,
+   24
+  ],
+  "flag": "/guess/api/flags/zaf.svg",
+  "alpha2Code": "ZA",
+  "alpha3Code": "ZAF",
+  "callingCodes": [
+   "27"
+  ]
+ },
+ {
+  "name": "South Korea",
+  "capital": "Seoul",
+  "currencies": [
+   {
+    "code": "KRW",
+    "name": "South Korean won",
+    "symbol": "₩"
+   }
+  ],
+  "population": 51684564,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   37,
+   127.5
+  ],
+  "flag": "/guess/api/flags/kor.svg",
+  "alpha2Code": "KR",
+  "alpha3Code": "KOR",
+  "callingCodes": [
+   "82"
+  ]
+ },
+ {
+  "name": "South Sudan",
+  "capital": "Juba",
+  "currencies": [
+   {
+    "code": "SSP",
+    "name": "South Sudanese pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 12188788,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   7,
+   30
+  ],
+  "flag": "/guess/api/flags/ssd.svg",
+  "alpha2Code": "SS",
+  "alpha3Code": "SSD",
+  "callingCodes": [
+   "211"
+  ]
+ },
+ {
+  "name": "Spain",
+  "capital": "Madrid",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 49359198,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   40,
+   -4
+  ],
+  "flag": "/guess/api/flags/esp.svg",
+  "alpha2Code": "ES",
+  "alpha3Code": "ESP",
+  "callingCodes": [
+   "34"
+  ]
+ },
+ {
+  "name": "Sri Lanka",
+  "capital": "Colombo",
+  "currencies": [
+   {
+    "code": "LKR",
+    "name": "Sri Lankan rupee",
+    "symbol": "Rs රු"
+   }
+  ],
+  "population": 21756000,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   7,
+   81
+  ],
+  "flag": "/guess/api/flags/lka.svg",
+  "alpha2Code": "LK",
+  "alpha3Code": "LKA",
+  "callingCodes": [
+   "94"
+  ]
+ },
+ {
+  "name": "Sudan",
+  "capital": "Khartoum",
+  "currencies": [
+   {
+    "code": "SDG",
+    "name": "Sudanese pound",
+    "symbol": "PT"
+   }
+  ],
+  "population": 51662147,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   15,
+   30
+  ],
+  "flag": "/guess/api/flags/sdn.svg",
+  "alpha2Code": "SD",
+  "alpha3Code": "SDN",
+  "callingCodes": [
+   "249"
+  ]
+ },
+ {
+  "name": "Suriname",
+  "capital": "Paramaribo",
+  "currencies": [
+   {
+    "code": "SRD",
+    "name": "Surinamese dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 639850,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   4,
+   -56
+  ],
+  "flag": "/guess/api/flags/sur.svg",
+  "alpha2Code": "SR",
+  "alpha3Code": "SUR",
+  "callingCodes": [
+   "597"
+  ]
+ },
+ {
+  "name": "Sweden",
+  "capital": "Stockholm",
+  "currencies": [
+   {
+    "code": "SEK",
+    "name": "Swedish krona",
+    "symbol": "kr"
+   }
+  ],
+  "population": 10596620,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   62,
+   15
+  ],
+  "flag": "/guess/api/flags/swe.svg",
+  "alpha2Code": "SE",
+  "alpha3Code": "SWE",
+  "callingCodes": [
+   "46"
+  ]
+ },
+ {
+  "name": "Switzerland",
+  "capital": "Bern",
+  "currencies": [
+   {
+    "code": "CHF",
+    "name": "Swiss franc",
+    "symbol": "Fr."
+   }
+  ],
+  "population": 9087659,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   47,
+   8
+  ],
+  "flag": "/guess/api/flags/che.svg",
+  "alpha2Code": "CH",
+  "alpha3Code": "CHE",
+  "callingCodes": [
+   "41"
+  ]
+ },
+ {
+  "name": "Syria",
+  "capital": "Damascus",
+  "currencies": [
+   {
+    "code": "SYP",
+    "name": "Syrian pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 25731836,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   35,
+   38
+  ],
+  "flag": "/guess/api/flags/syr.svg",
+  "alpha2Code": "SY",
+  "alpha3Code": "SYR",
+  "callingCodes": [
+   "963"
+  ]
+ },
+ {
+  "name": "São Tomé and Príncipe",
+  "capital": "São Tomé",
+  "currencies": [
+   {
+    "code": "STN",
+    "name": "São Tomé and Príncipe dobra",
+    "symbol": "Db"
+   }
+  ],
+  "population": 240254,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   1,
+   7
+  ],
+  "flag": "/guess/api/flags/stp.svg",
+  "alpha2Code": "ST",
+  "alpha3Code": "STP",
+  "callingCodes": [
+   "239"
+  ]
+ },
+ {
+  "name": "Taiwan",
+  "capital": "Taipei",
+  "currencies": [
+   {
+    "code": "TWD",
+    "name": "New Taiwan dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   23.5,
+   121
+  ],
+  "flag": "/guess/api/flags/twn.svg",
+  "alpha2Code": "TW",
+  "alpha3Code": "TWN",
+  "callingCodes": [
+   "886"
+  ]
+ },
+ {
+  "name": "Tajikistan",
+  "capital": "Dushanbe",
+  "currencies": [
+   {
+    "code": "TJS",
+    "name": "Tajikistani somoni",
+    "symbol": "ЅМ"
+   }
+  ],
+  "population": 10786734,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   39,
+   71
+  ],
+  "flag": "/guess/api/flags/tjk.svg",
+  "alpha2Code": "TJ",
+  "alpha3Code": "TJK",
+  "callingCodes": [
+   "992"
+  ]
+ },
+ {
+  "name": "Tanzania",
+  "capital": "Dodoma",
+  "currencies": [
+   {
+    "code": "TZS",
+    "name": "Tanzanian shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 70545865,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -6,
+   35
+  ],
+  "flag": "/guess/api/flags/tza.svg",
+  "alpha2Code": "TZ",
+  "alpha3Code": "TZA",
+  "callingCodes": [
+   "255"
+  ]
+ },
+ {
+  "name": "Thailand",
+  "capital": "Bangkok",
+  "currencies": [
+   {
+    "code": "THB",
+    "name": "Thai baht",
+    "symbol": "฿"
+   }
+  ],
+  "population": 71619863,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   15,
+   100
+  ],
+  "flag": "/guess/api/flags/tha.svg",
+  "alpha2Code": "TH",
+  "alpha3Code": "THA",
+  "callingCodes": [
+   "66"
+  ]
+ },
+ {
+  "name": "Timor-Leste",
+  "capital": "Dili",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 1418517,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   -8.83333333,
+   125.91666666
+  ],
+  "flag": "/guess/api/flags/tls.svg",
+  "alpha2Code": "TL",
+  "alpha3Code": "TLS",
+  "callingCodes": [
+   "670"
+  ]
+ },
+ {
+  "name": "Togo",
+  "capital": "Lomé",
+  "currencies": [
+   {
+    "code": "XOF",
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  ],
+  "population": 8591626,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   1.16666666
+  ],
+  "flag": "/guess/api/flags/tgo.svg",
+  "alpha2Code": "TG",
+  "alpha3Code": "TGO",
+  "callingCodes": [
+   "228"
+  ]
+ },
+ {
+  "name": "Tokelau",
+  "capital": "Fakaofo",
+  "currencies": [
+   {
+    "code": "NZD",
+    "name": "New Zealand dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -9,
+   -172
+  ],
+  "flag": "/guess/api/flags/tkl.svg",
+  "alpha2Code": "TK",
+  "alpha3Code": "TKL",
+  "callingCodes": [
+   "690"
+  ]
+ },
+ {
+  "name": "Tonga",
+  "capital": "Nuku'alofa",
+  "currencies": [
+   {
+    "code": "TOP",
+    "name": "Tongan paʻanga",
+    "symbol": "T$"
+   }
+  ],
+  "population": 103742,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -20,
+   -175
+  ],
+  "flag": "/guess/api/flags/ton.svg",
+  "alpha2Code": "TO",
+  "alpha3Code": "TON",
+  "callingCodes": [
+   "676"
+  ]
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "capital": "Port of Spain",
+  "currencies": [
+   {
+    "code": "TTD",
+    "name": "Trinidad and Tobago dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 1367764,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   11,
+   -61
+  ],
+  "flag": "/guess/api/flags/tto.svg",
+  "alpha2Code": "TT",
+  "alpha3Code": "TTO",
+  "callingCodes": [
+   "1868"
+  ]
+ },
+ {
+  "name": "Tunisia",
+  "capital": "Tunis",
+  "currencies": [
+   {
+    "code": "TND",
+    "name": "Tunisian dinar",
+    "symbol": "د.ت"
+   }
+  ],
+  "population": 12348573,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   34,
+   9
+  ],
+  "flag": "/guess/api/flags/tun.svg",
+  "alpha2Code": "TN",
+  "alpha3Code": "TUN",
+  "callingCodes": [
+   "216"
+  ]
+ },
+ {
+  "name": "Turkmenistan",
+  "capital": "Ashgabat",
+  "currencies": [
+   {
+    "code": "TMT",
+    "name": "Turkmenistan manat",
+    "symbol": "m"
+   }
+  ],
+  "population": 7618847,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   40,
+   60
+  ],
+  "flag": "/guess/api/flags/tkm.svg",
+  "alpha2Code": "TM",
+  "alpha3Code": "TKM",
+  "callingCodes": [
+   "993"
+  ]
+ },
+ {
+  "name": "Turks and Caicos Islands",
+  "capital": "Cockburn Town",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 46855,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   21.75,
+   -71.58333333
+  ],
+  "flag": "/guess/api/flags/tca.svg",
+  "alpha2Code": "TC",
+  "alpha3Code": "TCA",
+  "callingCodes": [
+   "1649"
+  ]
+ },
+ {
+  "name": "Tuvalu",
+  "capital": "Funafuti",
+  "currencies": [
+   {
+    "code": "AUD",
+    "name": "Australian dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "TVD",
+    "name": "Tuvaluan dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 9492,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -8,
+   178
+  ],
+  "flag": "/guess/api/flags/tuv.svg",
+  "alpha2Code": "TV",
+  "alpha3Code": "TUV",
+  "callingCodes": [
+   "688"
+  ]
+ },
+ {
+  "name": "Türkiye",
+  "capital": "Ankara",
+  "currencies": [
+   {
+    "code": "TRY",
+    "name": "Turkish lira",
+    "symbol": "₺"
+   }
+  ],
+  "population": 85878556,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   39,
+   35
+  ],
+  "flag": "/guess/api/flags/tur.svg",
+  "alpha2Code": "TR",
+  "alpha3Code": "TUR",
+  "callingCodes": [
+   "90"
+  ]
+ },
+ {
+  "name": "Uganda",
+  "capital": "Kampala",
+  "currencies": [
+   {
+    "code": "UGX",
+    "name": "Ugandan shilling",
+    "symbol": "Sh"
+   }
+  ],
+  "population": 51384894,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   1,
+   32
+  ],
+  "flag": "/guess/api/flags/uga.svg",
+  "alpha2Code": "UG",
+  "alpha3Code": "UGA",
+  "callingCodes": [
+   "256"
+  ]
+ },
+ {
+  "name": "Ukraine",
+  "capital": "Kyiv",
+  "currencies": [
+   {
+    "code": "UAH",
+    "name": "Ukrainian hryvnia",
+    "symbol": "₴"
+   }
+  ],
+  "population": 38980376,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   49,
+   32
+  ],
+  "flag": "/guess/api/flags/ukr.svg",
+  "alpha2Code": "UA",
+  "alpha3Code": "UKR",
+  "callingCodes": [
+   "380"
+  ]
+ },
+ {
+  "name": "United Arab Emirates",
+  "capital": "Abu Dhabi",
+  "currencies": [
+   {
+    "code": "AED",
+    "name": "United Arab Emirates dirham",
+    "symbol": "د.إ"
+   }
+  ],
+  "population": 11513149,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   24,
+   54
+  ],
+  "flag": "/guess/api/flags/are.svg",
+  "alpha2Code": "AE",
+  "alpha3Code": "ARE",
+  "callingCodes": [
+   "971"
+  ]
+ },
+ {
+  "name": "United Kingdom",
+  "capital": "London",
+  "currencies": [
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   }
+  ],
+  "population": 69502000,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   54,
+   -2
+  ],
+  "flag": "/guess/api/flags/gbr.svg",
+  "alpha2Code": "GB",
+  "alpha3Code": "GBR",
+  "callingCodes": [
+   "44"
+  ]
+ },
+ {
+  "name": "United States",
+  "capital": "Washington D.C.",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 341784857,
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   38,
+   -97
+  ],
+  "flag": "/guess/api/flags/usa.svg",
+  "alpha2Code": "US",
+  "alpha3Code": "USA",
+  "callingCodes": [
+   "1"
+  ]
+ },
+ {
+  "name": "United States Virgin Islands",
+  "capital": "Charlotte Amalie",
+  "currencies": [
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  ],
+  "population": 103792,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.35,
+   -64.933333
+  ],
+  "flag": "/guess/api/flags/vir.svg",
+  "alpha2Code": "VI",
+  "alpha3Code": "VIR",
+  "callingCodes": [
+   "1340"
+  ]
+ },
+ {
+  "name": "Uruguay",
+  "capital": "Montevideo",
+  "currencies": [
+   {
+    "code": "UYU",
+    "name": "Uruguayan peso",
+    "symbol": "$"
+   }
+  ],
+  "population": 3384688,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -33,
+   -56
+  ],
+  "flag": "/guess/api/flags/ury.svg",
+  "alpha2Code": "UY",
+  "alpha3Code": "URY",
+  "callingCodes": [
+   "598"
+  ]
+ },
+ {
+  "name": "Uzbekistan",
+  "capital": "Tashkent",
+  "currencies": [
+   {
+    "code": "UZS",
+    "name": "Uzbekistani soʻm",
+    "symbol": "so'm"
+   }
+  ],
+  "population": 37053428,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   41,
+   64
+  ],
+  "flag": "/guess/api/flags/uzb.svg",
+  "alpha2Code": "UZ",
+  "alpha3Code": "UZB",
+  "callingCodes": [
+   "998"
+  ]
+ },
+ {
+  "name": "Vanuatu",
+  "capital": "Port Vila",
+  "currencies": [
+   {
+    "code": "VUV",
+    "name": "Vanuatu vatu",
+    "symbol": "Vt"
+   }
+  ],
+  "population": 335169,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -16,
+   167
+  ],
+  "flag": "/guess/api/flags/vut.svg",
+  "alpha2Code": "VU",
+  "alpha3Code": "VUT",
+  "callingCodes": [
+   "678"
+  ]
+ },
+ {
+  "name": "Vatican City",
+  "capital": "Vatican City",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   41.9,
+   12.45
+  ],
+  "flag": "/guess/api/flags/vat.svg",
+  "alpha2Code": "VA",
+  "alpha3Code": "VAT",
+  "callingCodes": [
+   "3"
+  ]
+ },
+ {
+  "name": "Venezuela",
+  "capital": "Caracas",
+  "currencies": [
+   {
+    "code": "VES",
+    "name": "Venezuelan bolívar soberano",
+    "symbol": "Bs.S."
+   }
+  ],
+  "population": 28516896,
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   8,
+   -66
+  ],
+  "flag": "/guess/api/flags/ven.svg",
+  "alpha2Code": "VE",
+  "alpha3Code": "VEN",
+  "callingCodes": [
+   "58"
+  ]
+ },
+ {
+  "name": "Vietnam",
+  "capital": "Hanoi",
+  "currencies": [
+   {
+    "code": "VND",
+    "name": "Vietnamese đồng",
+    "symbol": "₫"
+   }
+  ],
+  "population": 101598527,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   16.16666666,
+   107.83333333
+  ],
+  "flag": "/guess/api/flags/vnm.svg",
+  "alpha2Code": "VN",
+  "alpha3Code": "VNM",
+  "callingCodes": [
+   "84"
+  ]
+ },
+ {
+  "name": "Wallis and Futuna",
+  "capital": "Mata-Utu",
+  "currencies": [
+   {
+    "code": "XPF",
+    "name": "CFP franc",
+    "symbol": "₣"
+   }
+  ],
+  "population": 0,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -13.3,
+   -176.2
+  ],
+  "flag": "/guess/api/flags/wlf.svg",
+  "alpha2Code": "WF",
+  "alpha3Code": "WLF",
+  "callingCodes": [
+   "681"
+  ]
+ },
+ {
+  "name": "Western Sahara",
+  "capital": "El Aaiún",
+  "currencies": [
+   {
+    "code": "DZD",
+    "name": "Algerian dinar",
+    "symbol": "دج"
+   },
+   {
+    "code": "MAD",
+    "name": "Moroccan dirham",
+    "symbol": "DH"
+   },
+   {
+    "code": "MRU",
+    "name": "Mauritanian ouguiya",
+    "symbol": "UM"
+   }
+  ],
+  "population": 0,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   24.5,
+   -13
+  ],
+  "flag": "/guess/api/flags/esh.svg",
+  "alpha2Code": "EH",
+  "alpha3Code": "ESH",
+  "callingCodes": [
+   "2"
+  ]
+ },
+ {
+  "name": "Yemen",
+  "capital": "Sana'a",
+  "currencies": [
+   {
+    "code": "YER",
+    "name": "Yemeni rial",
+    "symbol": "﷼"
+   }
+  ],
+  "population": 41773878,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   15,
+   48
+  ],
+  "flag": "/guess/api/flags/yem.svg",
+  "alpha2Code": "YE",
+  "alpha3Code": "YEM",
+  "callingCodes": [
+   "967"
+  ]
+ },
+ {
+  "name": "Zambia",
+  "capital": "Lusaka",
+  "currencies": [
+   {
+    "code": "ZMW",
+    "name": "Zambian kwacha",
+    "symbol": "ZK"
+   }
+  ],
+  "population": 21913874,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -15,
+   30
+  ],
+  "flag": "/guess/api/flags/zmb.svg",
+  "alpha2Code": "ZM",
+  "alpha3Code": "ZMB",
+  "callingCodes": [
+   "260"
+  ]
+ },
+ {
+  "name": "Zimbabwe",
+  "capital": "Harare",
+  "currencies": [
+   {
+    "code": "BWP",
+    "name": "Botswana pula",
+    "symbol": "P"
+   },
+   {
+    "code": "CNY",
+    "name": "Chinese yuan",
+    "symbol": "¥"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   },
+   {
+    "code": "GBP",
+    "name": "British pound",
+    "symbol": "£"
+   },
+   {
+    "code": "INR",
+    "name": "Indian rupee",
+    "symbol": "₹"
+   },
+   {
+    "code": "JPY",
+    "name": "Japanese yen",
+    "symbol": "¥"
+   },
+   {
+    "code": "USD",
+    "name": "United States dollar",
+    "symbol": "$"
+   },
+   {
+    "code": "ZAR",
+    "name": "South African rand",
+    "symbol": "Rs"
+   },
+   {
+    "code": "ZWG",
+    "name": "Zimbabwe Gold",
+    "symbol": "ZiG"
+   }
+  ],
+  "population": 16950795,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20,
+   30
+  ],
+  "flag": "/guess/api/flags/zwe.svg",
+  "alpha2Code": "ZW",
+  "alpha3Code": "ZWE",
+  "callingCodes": [
+   "263"
+  ]
+ },
+ {
+  "name": "Åland Islands",
+  "capital": "Mariehamn",
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "population": 0,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   60.116667,
+   19.9
+  ],
+  "flag": "/guess/api/flags/ala.svg",
+  "alpha2Code": "AX",
+  "alpha3Code": "ALA",
+  "callingCodes": [
+   "35818"
+  ]
+ }
+]
