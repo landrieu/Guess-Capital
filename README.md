@@ -21,3 +21,11 @@ The data is saved in the repository, so the game needs no other website. To refr
 
 - Countries, capitals and flags: [mledoze/countries](https://github.com/mledoze/countries), under the Open Database License (ODbL)
 - Population: [World Bank](https://data.worldbank.org/indicator/SP.POP.TOTL)
+
+## Build the game page
+
+```bash
+cd views && npm ci && NODE_OPTIONS=--openssl-legacy-provider npm run build
+```
+
+The page is built without source maps (`views/.env.production`) and calls the API at `/guess/api`. Copy `views/build/` to `/var/www/guess` on the server.
